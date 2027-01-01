@@ -1,5 +1,5 @@
 @echo off
-rem Hospital shift planner. Author: Oliver Pecka, school project, created with AI assistance (Claude)
+rem Hospital shift planner. Author: Oliver Pecka, school project, AI used for assistance
 cd /d "%~dp0.."
 rem Windows starts Python with the command py or python. Use py only if it really works.
 py -3 --version >nul 2>nul

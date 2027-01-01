@@ -2,7 +2,7 @@
 
 Konzolová aplikace, která paralelně hledá přípustné rozpisy denních a nočních služeb lékařů podle pravidel v konfiguračním souboru.
 
-Autor: Oliver Pecka, SPŠE Ječná, školní projekt do PV 2026/2027. Vytvořeno s pomocí AI (Claude). Úplná dokumentace: [doc/documentation.md](doc/documentation.md)
+Autor: Oliver Pecka, SPŠE Ječná, školní projekt do PV 2026/2027. AI použito pro asistenci. Úplná dokumentace: [doc/documentation.md](doc/documentation.md)
 
 ## Spuštění
 
