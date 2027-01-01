@@ -1,0 +1,36 @@
+{
+  "title": "O4V Changes during the period",
+  "start_date": "2027-02-01",
+  "days": 28,
+  "workers": 4,
+  "mode": "LIMIT 1",
+  "max_saved": 10000,
+  "doctors": {
+    "Adam": [],
+    "Barbora": [],
+    "Cyril": [],
+    "David": [],
+    "Eva": [],
+    "Filip": [],
+    "Gabriela": [],
+    "Hana": [],
+    "Ivan": [],
+    "Jana": []
+  },
+  "staffing": [
+    {"count": 2},
+    {"shifts": ["day"], "weekdays": ["mon", "tue", "wed", "thu", "fri"], "count": 3}
+  ],
+  "rules": [
+    {"type": "shift_count", "per": "day", "max": 1},
+    {"type": "unavailable", "doctors": ["Adam"], "weeks": [2]},
+    {"type": "unavailable", "doctors": ["Barbora"], "weekdays": ["mon"], "weeks": [1, 2, 3]},
+    {"type": "unavailable", "doctors": ["Cyril"], "shifts": ["night"], "weeks": [1, 2]},
+    {"type": "shift_count", "doctors": ["David"], "per": "period", "max": 8},
+    {"type": "not_together", "doctors": ["Eva", "Filip"], "weekdays": ["mon", "tue", "wed", "thu", "fri"]},
+    {"type": "forbidden_sequence", "doctors": ["Gabriela"], "sequence": ["work", "work", "work", "work"]},
+    {"type": "shift_count", "doctors": ["Hana"], "shifts": ["day"], "per": "week", "min": 1},
+    {"type": "preference", "doctors": ["Ivan"], "shifts": ["night"]},
+    {"type": "preference", "doctors": ["Jana"], "shifts": ["day"]}
+  ]
+}

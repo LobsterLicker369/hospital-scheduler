@@ -1,0 +1,24 @@
+{
+  "title": "R5X Staff shortage",
+  "start_date": "2027-02-01",
+  "days": 7,
+  "workers": 4,
+  "mode": "LIMIT 1",
+  "max_saved": 10000,
+  "doctors": {
+    "Adam": [],
+    "Barbora": [],
+    "Cyril": [],
+    "David": [],
+    "Eva": [],
+    "Filip": []
+  },
+  "staffing": [
+    {"count": 2}
+  ],
+  "rules": [
+    {"type": "shift_count", "per": "day", "max": 1},
+    {"type": "unavailable", "doctors": ["Adam", "Barbora", "Cyril"], "weekdays": ["fri"]},
+    {"type": "unavailable", "doctors": ["David"], "weekdays": ["fri"]}
+  ]
+}

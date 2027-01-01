@@ -1,0 +1,18 @@
+{
+  "title": "VO1 Simple planning",
+  "start_date": "2027-02-01",
+  "days": 2,
+  "workers": 4,
+  "mode": "UNLIMITED",
+  "max_saved": 10000,
+  "doctors": {
+    "Adam": [],
+    "Barbora": []
+  },
+  "staffing": [
+    {"count": 1}
+  ],
+  "rules": [
+    {"type": "shift_count", "per": "day", "max": 1}
+  ]
+}

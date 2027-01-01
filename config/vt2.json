@@ -1,0 +1,27 @@
+{
+  "title": "VT2 Individual availability",
+  "start_date": "2027-02-01",
+  "days": 7,
+  "workers": 4,
+  "mode": "UNLIMITED",
+  "max_saved": 10000,
+  "doctors": {
+    "Adam": [],
+    "Barbora": [],
+    "Cyril": [],
+    "David": [],
+    "Eva": []
+  },
+  "staffing": [
+    {"count": 1}
+  ],
+  "rules": [
+    {"type": "shift_count", "per": "day", "max": 1},
+    {"type": "unavailable", "doctors": ["Adam"], "weekdays": ["mon", "wed"]},
+    {"type": "unavailable", "doctors": ["Barbora"], "weekdays": ["sat", "sun"]},
+    {"type": "unavailable", "doctors": ["Cyril"], "shifts": ["day"]},
+    {"type": "shift_count", "doctors": ["David"], "per": "week", "min": 2},
+    {"type": "shift_count", "doctors": ["Eva"], "per": "week", "max": 3},
+    {"type": "forbidden_sequence", "sequence": ["night", "day"]}
+  ]
+}

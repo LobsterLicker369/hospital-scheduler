@@ -1,0 +1,31 @@
+{
+  "title": "VU3 Qualifications and relations",
+  "start_date": "2027-02-01",
+  "days": 7,
+  "workers": 4,
+  "mode": "LIMIT 10",
+  "max_saved": 10000,
+  "doctors": {
+    "Adam": ["surgery"],
+    "Barbora": ["surgery"],
+    "Cyril": ["surgery"],
+    "David": [],
+    "Eva": [],
+    "Filip": [],
+    "Gabriela": ["surgery", "intensive care"],
+    "Hana": ["anesthesiology"]
+  },
+  "staffing": [
+    {"count": 2}
+  ],
+  "rules": [
+    {"type": "shift_count", "per": "day", "max": 1},
+    {"type": "qualification", "qualification": "surgery", "min": 1},
+    {"type": "only_with", "doctors": ["David"], "partners": ["Adam", "Gabriela"]},
+    {"type": "not_together", "doctors": ["Barbora", "Cyril"]},
+    {"type": "unavailable", "doctors": ["Eva"], "weekdays": ["tue", "thu"]},
+    {"type": "unavailable", "doctors": ["Filip"], "weekdays": ["sat", "sun"]},
+    {"type": "forbidden_sequence", "doctors": ["Gabriela"], "sequence": ["night", "night"]},
+    {"type": "unavailable", "doctors": ["Hana"], "shifts": ["night"]}
+  ]
+}
